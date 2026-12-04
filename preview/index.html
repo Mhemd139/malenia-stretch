@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malenia Stretch — every screen</title>
+<style>
+  body { margin: 0; background: #F4F1EA; font: 15px/1.5 "Segoe UI", sans-serif; color: #2E2C27; }
+  main { max-width: 1060px; margin: 0 auto; padding: 36px 24px 60px; }
+  h1 { font-size: 26px; margin: 0; }
+  .sub { color: #6B6A63; margin: 4px 0 28px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: #A8A69C; margin: 32px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 18px; }
+  figure { margin: 0; }
+  .desk { background: linear-gradient(135deg, #1F2933, #2D3A45); border-radius: 12px; padding: 18px; display: grid; place-items: center; }
+  .desk img { width: 400px; max-width: 100%; display: block; }
+  figcaption { margin-top: 8px; font-size: 13px; color: #6B6A63; }
+  figcaption b { color: #2E2C27; }
+  .tray { background: #2B2B2B; color: #F2F2F2; border-radius: 8px; padding: 6px 0; width: 180px; font-size: 13px; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+  .tray div { padding: 6px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Malenia Stretch — every screen</h1>
+  <p class="sub">Shown on a dark desktop, as it appears in the bottom-right corner above the taskbar.</p>
+
+  <h2>First launch</h2>
+  <div class="grid">
+    <figure><div class="desk"><img src="screens/1-welcome.png" alt=""></div>
+      <figcaption><b>Welcome.</b> Shown once after install. "Got it" hides it; the first reminder comes 20 min later.</figcaption></figure>
+  </div>
+
+  <h2>Reminders — every 20 min, rotating</h2>
+  <div class="grid">
+    <figure><div class="desk"><img src="screens/2-chin-tucks.png" alt=""></div>
+      <figcaption><b>1. Chin tucks</b> — 45 sec</figcaption></figure>
+    <figure><div class="desk"><img src="screens/3-neck-stretch.png" alt=""></div>
+      <figcaption><b>2. Neck side stretch</b> — 40 sec</figcaption></figure>
+    <figure><div class="desk"><img src="screens/4-back-arch.png" alt=""></div>
+      <figcaption><b>3. Back arch</b> — 40 sec</figcaption></figure>
+    <figure><div class="desk"><img src="screens/5-walk.png" alt=""></div>
+      <figcaption><b>4. Walk around</b> — 2 min</figcaption></figure>
+  </div>
+
+  <h2>After pressing a button</h2>
+  <div class="grid">
+    <figure><div class="desk"><img src="screens/6-countdown.png" alt=""></div>
+      <figcaption><b>Start →</b> countdown with a progress bar along the bottom. Done / Stop.</figcaption></figure>
+    <figure><div class="desk"><img src="screens/7-done.png" alt=""></div>
+      <figcaption><b>Done →</b> victory pose and today's count, hides after 4 sec.</figcaption></figure>
+    <figure><div class="desk"><img src="screens/8-snooze.png" alt=""></div>
+      <figcaption><b>Snooze →</b> she sulks, hides after 2.5 sec, back in 10 min.</figcaption></figure>
+    <figure><div class="desk"><div class="tray"><div>Stretch now</div><div>Pause 1 hour</div><div>Quit</div></div></div>
+      <figcaption><b>Tray menu</b> (drawn here; the real one is the standard Windows menu) — click her icon by the clock.</figcaption></figure>
+  </div>
+</main>
+</body>
+</html>

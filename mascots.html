@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mascot options</title>
+<style>
+  body { margin: 0; background: #F4F1EA; font: 15px/1.5 -apple-system, "Segoe UI", sans-serif; color: #2E2C27; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #6B6A63; margin: 0 0 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+  .opt { background: #FCFCFB; border-radius: 14px; padding: 20px; text-align: center; }
+  .opt svg { width: 170px; height: 220px; overflow: visible;
+    filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 6px 6px rgba(0,0,0,.18)); }
+  h2 { font-size: 18px; margin: 12px 0 2px; }
+  .why { color: #6B6A63; font-size: 13px; margin: 0 0 14px; }
+  .card { text-align: left; background: #fff; border: 1px solid #E4E3DC; border-radius: 12px; padding: 12px 14px; }
+  .card b { display: block; font-size: 14px; }
+  .card span { color: #6B6A63; font-size: 13px; }
+  .card .reps { color: #C6613F; font-weight: 600; font-size: 13px; margin-top: 4px; }
+  .btns { margin-top: 8px; display: flex; gap: 6px; }
+  .btns i { font-style: normal; font-size: 12px; padding: 4px 12px; border-radius: 999px; background: #EEECE6; }
+  .btns i:first-child { background: #2E2C27; color: #fff; }
+
+  .bob { animation: bob 2.4s ease-in-out infinite alternate; }
+  @keyframes bob { to { transform: translateY(-5px); } }
+  .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+  @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+  .wave { transform-box: view-box; transform-origin: 148px 138px; animation: wave 1.2s ease-in-out infinite alternate; }
+  @keyframes wave { from { transform: rotate(-25deg); } to { transform: rotate(-65deg); } }
+  .glow { animation: glow 1.6s ease-in-out infinite alternate; }
+  @keyframes glow { to { opacity: .45; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mascot options</h1>
+  <p class="sub">Based on what he follows: science &amp; AI, Elden Ring, art, food.</p>
+  <div class="grid">
+
+    <div class="opt">
+      <svg viewBox="0 0 200 260">
+        <g class="bob">
+          <g stroke="#1D1B19" stroke-width="12" stroke-linecap="round" fill="none">
+            <path d="M84 180 L82 232"/><path d="M116 180 L118 232"/>
+            <path d="M52 132 L32 172"/>
+          </g>
+          <ellipse cx="74" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <ellipse cx="126" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <g class="wave"><path d="M148 138 L186 138" stroke="#1D1B19" stroke-width="12" stroke-linecap="round"/></g>
+          <defs>
+            <radialGradient id="fal" cx="40%" cy="35%" r="70%">
+              <stop offset="0" stop-color="#D49A4A"/><stop offset="1" stop-color="#8E5220"/>
+            </radialGradient>
+          </defs>
+          <circle cx="100" cy="125" r="62" fill="url(#fal)"/>
+          <g fill="#7A4219" opacity=".55">
+            <circle cx="62" cy="100" r="4"/><circle cx="140" cy="96" r="3"/><circle cx="72" cy="160" r="3.5"/>
+            <circle cx="132" cy="162" r="4"/><circle cx="100" cy="176" r="3"/><circle cx="150" cy="130" r="3"/>
+          </g>
+          <g fill="#5E8A3A">
+            <rect x="78" y="80" width="6" height="3" rx="1.5" transform="rotate(25 81 81)"/>
+            <rect x="122" y="150" width="6" height="3" rx="1.5" transform="rotate(-20 125 151)"/>
+            <rect x="56" y="134" width="5" height="3" rx="1.5"/>
+          </g>
+          <g fill="#F3E6C4">
+            <ellipse cx="96" cy="72" rx="4" ry="2.2" transform="rotate(-20 96 72)"/>
+            <ellipse cx="112" cy="76" rx="4" ry="2.2" transform="rotate(15 112 76)"/>
+            <ellipse cx="128" cy="86" rx="4" ry="2.2" transform="rotate(40 128 86)"/>
+          </g>
+          <ellipse cx="68" cy="138" rx="9" ry="6" fill="#F08C7A" opacity=".75"/>
+          <ellipse cx="132" cy="138" rx="9" ry="6" fill="#F08C7A" opacity=".75"/>
+          <g class="eyes">
+            <ellipse cx="82" cy="118" rx="7" ry="10" fill="#1D1B19"/><circle cx="80" cy="114" r="2.6" fill="#fff"/>
+            <ellipse cx="118" cy="118" rx="7" ry="10" fill="#1D1B19"/><circle cx="116" cy="114" r="2.6" fill="#fff"/>
+          </g>
+          <path d="M88 138 Q100 156 112 138 Z" fill="#3A1A10"/>
+        </g>
+      </svg>
+      <h2>Fala the Falafel</h2>
+      <p class="why">Same idea as the rigatoni, but local. Follows food pages.</p>
+      <div class="card"><b>Chin tucks</b><span>Crispy outside, stiff inside? Slide your head back.</span>
+        <div class="reps">10 slow reps</div><div class="btns"><i>Start</i><i>Snooze</i></div></div>
+    </div>
+
+    <div class="opt">
+      <svg viewBox="0 0 200 260">
+        <g class="bob">
+          <g stroke="#1D1B19" stroke-width="12" stroke-linecap="round" fill="none">
+            <path d="M84 184 L82 232"/><path d="M116 184 L118 232"/>
+            <path d="M52 132 L32 170"/>
+          </g>
+          <ellipse cx="74" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <ellipse cx="126" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <path d="M14 160 h34 v18 c0 14 -17 24 -17 24 c0 0 -17 -10 -17 -24 Z" fill="#C6613F"/>
+          <path d="M31 164 v32 M20 174 h22" stroke="#F3D9B0" stroke-width="3"/>
+          <g class="wave"><path d="M148 138 L186 138" stroke="#1D1B19" stroke-width="12" stroke-linecap="round"/></g>
+          <defs>
+            <linearGradient id="steel" x1="0" x2="1">
+              <stop offset="0" stop-color="#D6DBE1"/><stop offset="1" stop-color="#8C949D"/>
+            </linearGradient>
+          </defs>
+          <path d="M100 64 C96 40 112 24 134 20 C124 34 122 48 110 66 Z" fill="#C6613F"/>
+          <rect x="50" y="60" width="100" height="128" rx="48" fill="url(#steel)"/>
+          <path d="M100 62 V100" stroke="#7B828B" stroke-width="3"/>
+          <rect x="62" y="102" width="76" height="34" rx="14" fill="#2A2D33"/>
+          <g class="eyes">
+            <ellipse cx="84" cy="119" rx="6" ry="8" fill="#FFE9A8"/>
+            <ellipse cx="116" cy="119" rx="6" ry="8" fill="#FFE9A8"/>
+          </g>
+          <ellipse cx="70" cy="150" rx="8" ry="5" fill="#F08C7A" opacity=".6"/>
+          <ellipse cx="130" cy="150" rx="8" ry="5" fill="#F08C7A" opacity=".6"/>
+          <path d="M90 152 Q100 160 110 152" stroke="#4E545B" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <g fill="#6E757E"><circle cx="64" cy="170" r="2.5"/><circle cx="136" cy="170" r="2.5"/><circle cx="100" cy="176" r="2.5"/></g>
+        </g>
+      </svg>
+      <h2>Sir Slouch</h2>
+      <p class="why">A tiny knight. He follows Elden Ring.</p>
+      <div class="card"><b>Neck side stretch</b><span>Rest at a site of grace. Ear toward shoulder.</span>
+        <div class="reps">20 sec each side</div><div class="btns"><i>Start</i><i>Snooze</i></div></div>
+    </div>
+
+    <div class="opt">
+      <svg viewBox="0 0 200 260">
+        <g class="bob">
+          <g stroke="#1D1B19" stroke-width="12" stroke-linecap="round" fill="none">
+            <path d="M84 182 L82 232"/><path d="M116 182 L118 232"/>
+            <path d="M50 132 L32 172"/>
+            <path d="M100 62 V42" stroke-width="5"/>
+          </g>
+          <ellipse cx="74" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <ellipse cx="126" cy="238" rx="16" ry="8" fill="#1D1B19"/>
+          <circle class="glow" cx="100" cy="36" r="8" fill="#C6613F"/>
+          <g class="wave"><path d="M148 138 L186 138" stroke="#1D1B19" stroke-width="12" stroke-linecap="round"/></g>
+          <rect x="40" y="100" width="12" height="28" rx="5" fill="#B9B3A6"/>
+          <rect x="148" y="100" width="12" height="28" rx="5" fill="#B9B3A6"/>
+          <rect x="48" y="62" width="104" height="124" rx="26" fill="#E8E4DA"/>
+          <rect x="62" y="80" width="76" height="58" rx="16" fill="#24343A"/>
+          <g class="eyes">
+            <rect x="78" y="96" width="11" height="19" rx="5.5" fill="#7EE0C3"/>
+            <rect x="111" y="96" width="11" height="19" rx="5.5" fill="#7EE0C3"/>
+          </g>
+          <path d="M88 124 Q100 132 112 124" stroke="#7EE0C3" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <ellipse cx="64" cy="154" rx="8" ry="5" fill="#F08C7A" opacity=".7"/>
+          <ellipse cx="136" cy="154" rx="8" ry="5" fill="#F08C7A" opacity=".7"/>
+          <g><circle cx="88" cy="164" r="4" fill="#C6613F"/><circle cx="100" cy="164" r="4" fill="#E2B33C"/><circle cx="112" cy="164" r="4" fill="#5FA8A0"/></g>
+        </g>
+      </svg>
+      <h2>Bit the Robot</h2>
+      <p class="why">Fits his science &amp; AI follows (3Blue1Brown, CERN, Claude).</p>
+      <div class="card"><b>Thoracic extension</b><span>Posture check. Hands behind head, arch back.</span>
+        <div class="reps">10 reps</div><div class="btns"><i>Start</i><i>Snooze</i></div></div>
+    </div>
+
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+STATE.md
+audit/
+SECURITY-REPORT.md
+SECURITY-AUDIT-PROMPT*.md
+*.exe
+app/node_modules/
+app/src-tauri/target/
+app/src-tauri/gen/
